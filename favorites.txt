@@ -1,3 +1,6 @@
 Pizza
 burger
 pasta
+Batman
+Spiderman
+Superman
